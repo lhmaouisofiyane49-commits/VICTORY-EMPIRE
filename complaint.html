@@ -3,51 +3,60 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>تقديم شكاية</title>
+<title>نظام الشكايات | VICTORY EMPIRE</title>
 
 <style>
 body{
 background:#111;
-color:white;
-font-family:Arial;
-padding:20px;
+font-family:Arial,sans-serif;
+color:#fff;
+margin:0;
 }
 
 .container{
 max-width:700px;
-margin:auto;
-background:#1e1e1e;
-padding:25px;
-border-radius:10px;
+margin:40px auto;
+background:#1b1b1b;
+padding:30px;
+border-radius:15px;
+border:2px solid gold;
 }
 
 h1{
-color:gold;
 text-align:center;
+color:gold;
 }
 
 label{
 display:block;
 margin-top:15px;
+font-weight:bold;
 }
 
-input,textarea{
+input,select,textarea{
 width:100%;
 padding:12px;
 margin-top:5px;
-border-radius:8px;
 border:none;
+border-radius:8px;
+font-size:16px;
+}
+
+textarea{
+height:120px;
+resize:vertical;
 }
 
 button{
-margin-top:20px;
 width:100%;
 padding:15px;
+margin-top:20px;
 background:gold;
-border:none;
-border-radius:8px;
+color:black;
 font-size:18px;
 font-weight:bold;
+border:none;
+border-radius:10px;
 cursor:pointer;
 }
 
@@ -65,24 +74,51 @@ background:orange;
 
 <form>
 
-<label>اسم المشتكي</label>
-<input type="text" placeholder="اكتب اسمك">
+<label>👤 اسم المشتكي</label>
+<input type="text" required>
 
-<label>اسم المشتكى به</label>
-<input type="text" placeholder="اكتب اسم الشخص">
+<label>🆔 ID المشتكي</label>
+<input type="number" required>
 
-<label>سبب الشكاية</label>
-<textarea rows="5" placeholder="اكتب السبب بالتفصيل"></textarea>
+<label>👤 اسم المشتكى به</label>
+<input type="text" required>
 
-<label>الدليل (رابط صورة أو فيديو)</label>
-<input type="url" placeholder="https://">
+<label>🆔 ID المشتكى به</label>
+<input type="number" required>
 
-<label>رقم الهاتف (اختياري)</label>
+<label>📂 نوع الشكاية</label>
+<select required>
+<option>سب وشتم</option>
+<option>RDM</option>
+<option>VDM</option>
+<option>Power Gaming</option>
+<option>Fear RP</option>
+<option>استفزاز</option>
+<option>غش</option>
+<option>أخرى</option>
+</select>
+
+<label>📍 مكان الواقعة</label>
 <input type="text">
 
-<button type="submit">
-إرسال الشكاية
-</button>
+<label>📅 تاريخ الواقعة</label>
+<input type="date">
+
+<label>⏰ وقت الواقعة</label>
+<input type="time">
+
+<label>📝 وصف الشكاية</label>
+<textarea required></textarea>
+
+<label>📎 رابط الدليل (صورة أو فيديو)</label>
+<input type="url" placeholder="https://">
+
+<label>
+<input type="checkbox" required>
+أؤكد أن جميع المعلومات صحيحة.
+</label>
+
+<button type="submit">🚀 إرسال الشكاية</button>
 
 </form>
 
