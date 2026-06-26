@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تقديم شكاية</title>
+
+<style>
+body{
+background:#111;
+color:white;
+font-family:Arial;
+padding:20px;
+}
+
+.container{
+max-width:700px;
+margin:auto;
+background:#1e1e1e;
+padding:25px;
+border-radius:10px;
+}
+
+h1{
+color:gold;
+text-align:center;
+}
+
+label{
+display:block;
+margin-top:15px;
+}
+
+input,textarea{
+width:100%;
+padding:12px;
+margin-top:5px;
+border-radius:8px;
+border:none;
+}
+
+button{
+margin-top:20px;
+width:100%;
+padding:15px;
+background:gold;
+border:none;
+border-radius:8px;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+}
+
+button:hover{
+background:orange;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>📋 تقديم شكاية</h1>
+
+<form>
+
+<label>اسم المشتكي</label>
+<input type="text" placeholder="اكتب اسمك">
+
+<label>اسم المشتكى به</label>
+<input type="text" placeholder="اكتب اسم الشخص">
+
+<label>سبب الشكاية</label>
+<textarea rows="5" placeholder="اكتب السبب بالتفصيل"></textarea>
+
+<label>الدليل (رابط صورة أو فيديو)</label>
+<input type="url" placeholder="https://">
+
+<label>رقم الهاتف (اختياري)</label>
+<input type="text">
+
+<button type="submit">
+إرسال الشكاية
+</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
